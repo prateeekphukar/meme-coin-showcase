@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Coin Discovery & Ranking | Showcase</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-bg: #0f172a;
+            --secondary-bg: #1e293b;
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+        body {
+            background-color: var(--primary-bg);
+            color: var(--text-main);
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+        .hero-section {
+            padding: 100px 0;
+            background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.1), transparent);
+        }
+        .card {
+            background-color: var(--secondary-bg);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: var(--text-main);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .accent-text { color: var(--accent-color); }
+        .btn-primary {
+            background-color: var(--accent-color);
+            border: none;
+            color: var(--primary-bg);
+            font-weight: 600;
+        }
+        .btn-outline-light { border-color: rgba(255,255,255,0.2); }
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+        .code-block {
+            background: #000;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: monospace;
+            overflow-x: auto;
+        }
+        .badge-score {
+            font-size: 1.2rem;
+            background: rgba(56, 189, 248, 0.2);
+            color: var(--accent-color);
+            border: 1px solid var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark pt-4">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🚀 MEME<span class="accent-text">SCOUT</span></a>
+            <div class="ms-auto">
+                <a href="https://github.com/prateeekphukar/meme-coin-backend" class="btn btn-outline-light btn-sm">
+                    <i class="fab fa-github me-2"></i>View on GitHub
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-4">Discover the Next <span class="accent-text">100x</span> Meme Coin</h1>
+            <p class="lead text-muted mb-5 mx-auto" style="max-width: 700px;">
+                A professional-grade backend architecture for real-time meme coin discovery, ranking, and monitoring. Powered by NestJS and advanced scoring algorithms.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#features" class="btn btn-primary btn-lg px-5">Explore Features</a>
+                <a href="#api" class="btn btn-outline-light btn-lg px-5">API Docs</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Results Section -->
+    <section class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Intelligent <span class="accent-text">Ranking</span> Results</h2>
+            <p class="text-muted">How our engine evaluates potential</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 p-4">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <h5 class="mb-0 fw-bold">PEPE</h5>
+                            <small class="text-muted">Ethereum</small>
+                        </div>
+                        <span class="badge badge-score px-3 py-2">0.82</span>
+                    </div>
+                    <p class="small text-muted mb-4">"🔥 Exceptional meme potential. Strong momentum and optimal token age detected."</p>
+                    <div class="progress mb-2" style="height: 6px; background: rgba(255,255,255,0.05);">
+                        <div class="progress-bar bg-info" style="width: 85%"></div>
+                    </div>
+                    <div class="d-flex justify-content-between x-small">
+                        <span>Momentum</span>
+                        <span>85%</span>
+                    </div>
+                </div>
+            </div>
+            <!-- More result cards... -->
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-4">
+                    <i class="fas fa-radar feature-icon"></i>
+                    <h4>Real-time Discovery</h4>
+                    <p class="text-muted">Scans DEXs every 2 minutes for new pairs and trending tokens using DexScreener APIs.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fas fa-brain feature-icon"></i>
+                    <h4>Scoring Engine</h4>
+                    <p class="text-muted">Sophisticated algorithm weighing momentum, liquidity, stability, and age factors.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fas fa-bell feature-icon"></i>
+                    <h4>Smart Alerts</h4>
+                    <p class="text-muted">Custom triggers for price movements, score changes, and new high-potential launches.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Snippet -->
+    <section id="api" class="container py-5">
+        <div class="card p-5">
+            <h3 class="mb-4 fw-bold">Ready for <span class="accent-text">Frontend</span> Integration</h3>
+            <p class="text-muted mb-4">Clean RESTful endpoints with full Swagger documentation.</p>
+            <div class="code-block">
+<span class="text-info">GET</span> /api/v1/tokens/top-memes?limit=20&sort=score
+
+<span class="text-muted">// Response Payload</span>
+{
+  "symbol": "DOGE",
+  "priceUsd": 0.08,
+  "score": 0.75,
+  "explanation": "Strong liquidity with steady growth..."
+}
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 text-center text-muted border-top border-secondary mt-5">
+        <div class="container">
+            <p>© 2026 MemeScout Backend Showcase. Built with NestJS, PostgreSQL, & Redis.</p>
+            <div class="d-flex justify-content-center gap-3 mt-3">
+                <a href="#" class="text-muted"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-muted"><i class="fab fa-discord"></i></a>
+                <a href="#" class="text-muted"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
